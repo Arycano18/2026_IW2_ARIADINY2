@@ -16,7 +16,8 @@ while ($row = $stmt ->fetchObject()) {
      </tr>";
 }
 $resultado .= "</table>";
-return $resultado;
+echo $resultado;
 
 };
+
 ?>
